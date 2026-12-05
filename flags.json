@@ -1,0 +1,15 @@
+{
+  "flags": {
+    "mvsep": false,
+    "modelUpdates": true,
+    "visualSearch": true,
+    "captionIndexing": true,
+    "clipIdleUnload": true
+  },
+  "message": {
+    "id": "",
+    "es": "",
+    "en": ""
+  },
+  "blockedVersions": []
+}
