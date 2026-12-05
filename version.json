@@ -1,6 +1,5 @@
 {
-  "latest": "2.1.0",
+  "latest": "2.1.2",
   "url": "https://drive.google.com/drive/folders/1Lz9V5xuuokjUzQ457stD_nOKoFkVUi37?usp=sharing",
-  "notes": "Requiere Windows 10 o posterior. Nuevo selector de carpetas, cuadros de diálogo propios y opción Eliminar.",
-  "notes_en": "Requires Windows 10 or later. New folder picker, themed dialogs and a Delete option."
-}
+  "notes": "Versión de estabilidad: la aplicación ya no se cierra por errores inesperados, no deja procesos de IA abiertos si se cierra de forma anómala y usa menos memoria en sesiones largas. Nuevo icono de la aplicación y opción para liberar la memoria de la búsqueda visual cuando no se usa. Requiere Windows 10 o posterior.",
+  "notes_en": "Stability release: the app no longer closes on unexpected errors, leaves no AI processes running if it closes abnormally and uses less memory in long sessions. New app icon and an option to free the visual search memory when it is not in use. Requires Windows 10 or later."
