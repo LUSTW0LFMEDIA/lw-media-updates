@@ -4,8 +4,8 @@
     {
       "id": "koboldcpp",
       "version": "2",
-      "notes": "Motor de JoyCaption v1.125.1.",
-      "notes_en": "JoyCaption engine v1.125.1.",
+      "notes": "Motor de JoyCaption v1.126.",
+      "notes_en": "JoyCaption engine v1.126.",
       "files": [
         { "name": "koboldcpp.exe", "url": "https://github.com/LostRuins/koboldcpp/releases/download/v1.126/koboldcpp.exe", "sha256": "cf5afa46815d2f54ccdf5f8010cffac0725d26e3953cee9711e245430eef3d49" }
       ]
