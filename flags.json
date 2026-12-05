@@ -1,6 +1,6 @@
 {
   "flags": {
-    "mvsep": true,
+    "mvsep": false,
     "modelUpdates": true,
     "visualSearch": true,
     "captionIndexing": true,
