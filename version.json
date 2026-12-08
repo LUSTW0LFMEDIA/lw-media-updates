@@ -1,6 +1,6 @@
 {
-  "latest": "2.1.2",
-  "url": "https://github.com/LUSTW0LFMEDIA/lw-media-updates/releases/download/2.1.2/LW-MEDIA-Setup-2.1.2.msi",
-  "notes": "Versión de estabilidad: la aplicación ya no se cierra por errores inesperados, no deja procesos de IA abiertos si se cierra de forma anómala y usa menos memoria en sesiones largas. Nuevo icono de la aplicación y opción para liberar la memoria de la búsqueda visual cuando no se usa. Requiere Windows 10 o posterior.",
-  "notes_en": "Stability release: the app no longer closes on unexpected errors, leaves no AI processes running if it closes abnormally and uses less memory in long sessions. New app icon and an option to free the visual search memory when it is not in use. Requires Windows 10 or later."
+  "latest": "2.1.3",
+  "url": "https://github.com/LUSTW0LFMEDIA/lw-media-updates/releases/tag/v2.1.3",
+  "notes": "Galería más fluida, búsqueda de fotos parecidas unas 8 veces más rápida gracias al nuevo módulo nativo, y desenfoque detrás de Ajustes y de los avisos (se puede desactivar). Requiere Windows 10 o posterior.",
+  "notes_en": "Smoother gallery, finding similar photos about 8 times faster thanks to the new native module, and a blur behind Settings and dialogs (can be turned off). Requires Windows 10 or later."
 }
