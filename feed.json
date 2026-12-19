@@ -40,6 +40,27 @@
           ]
         }
       ]
+    },
+    {
+      "id": "lw.browser",
+      "displayName": "LW Browser",
+      "releases": [
+        {
+          "version": "1.0.0",
+          "channel": "stable",
+          "package": {
+            "url": "https://github.com/LUSTW0LFMEDIA/lw-media-updates/releases/download/lw.browser-v1.0.0/lw.browser-1.0.0.zip",
+            "sha256": "b21ad22b0bed316284e8bca12898bb477d291a85941fa189935915d60165d5ed",
+            "size": 199533983,
+            "type": "zip",
+            "executable": "lwbrowser.exe"
+          },
+          "date": "2026-12-19",
+          "notes": [
+            "Primera versión publicada"
+          ]
+        }
+      ]
     }
   ]
 }
