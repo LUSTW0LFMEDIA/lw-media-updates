@@ -19,6 +19,27 @@
           "notes": []
         }
       ]
+    },
+    {
+      "id": "lw.sequence",
+      "displayName": "LW Sequence",
+      "releases": [
+        {
+          "version": "0.6.0",
+          "channel": "stable",
+          "package": {
+            "url": "https://github.com/LUSTW0LFMEDIA/lw-media-updates/releases/download/lw.sequence-v0.6.0/lw.sequence-0.6.0.zip",
+            "sha256": "3b0b8573b3d60df42c2cbf49a092168a3bae1b89bdfb6937ae0eff80411eec77",
+            "size": 103225437,
+            "type": "zip",
+            "executable": "LW.Sequence.App.exe"
+          },
+          "date": "2026-12-19",
+          "notes": [
+            "Primera versión publicada"
+          ]
+        }
+      ]
     }
   ]
 }
