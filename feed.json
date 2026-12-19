@@ -82,6 +82,27 @@
           ]
         }
       ]
+    },
+    {
+      "id": "lw.creative-center",
+      "displayName": "LW Creative Center",
+      "releases": [
+        {
+          "version": "0.2.0-alpha",
+          "channel": "stable",
+          "package": {
+            "url": "https://github.com/LUSTW0LFMEDIA/lw-media-updates/releases/download/lw.creative-center-v0.2.0-alpha/lw.creative-center-0.2.0-alpha.msi",
+            "sha256": "591c23dcb62390a59dd8ddf0d3bda3d0fa1b5e61e7e5d0cde5666a03758f210e",
+            "size": 59143067,
+            "type": "msi",
+            "executable": "%LOCALAPPDATA%\\Programs\\Lustwolf Media\\LW Creative Center\\LW Creative Center.exe"
+          },
+          "date": "2026-12-19",
+          "notes": [
+            "Descargas y actualizaciones de apps"
+          ]
+        }
+      ]
     }
   ]
 }
