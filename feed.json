@@ -61,6 +61,27 @@
           ]
         }
       ]
+    },
+    {
+      "id": "lw.remote",
+      "displayName": "LW Remote",
+      "releases": [
+        {
+          "version": "6.2",
+          "channel": "stable",
+          "package": {
+            "url": "https://github.com/LUSTW0LFMEDIA/lw-media-updates/releases/download/lw.remote-v6.2/lw.remote-6.2.zip",
+            "sha256": "80774aee1fad79165fc0a590a4d94d633061ae4e871d48f8b4cdb3a9de453acf",
+            "size": 902101,
+            "type": "files",
+            "installTo": "%APPDATA%\\REAPER\\reaper_www_root"
+          },
+          "date": "2026-12-19",
+          "notes": [
+            "Nuevas fuentes LW"
+          ]
+        }
+      ]
     }
   ]
 }
