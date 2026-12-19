@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "apps": [
+    {
+      "id": "lw.library-player",
+      "displayName": "LW Library Player",
+      "releases": [
+        {
+          "version": "2.1.3",
+          "channel": "stable",
+          "package": {
+            "url": "https://github.com/LUSTW0LFMEDIA/lw-media-updates/releases/download/v2.1.3/LW-MEDIA-Setup-2.1.3.msi",
+            "sha256": "e0090e11c717da943129f78bd82e8a85bdaab1f0f434bee19e48ba6ebdc8e441",
+            "size": 156110848,
+            "type": "msi",
+            "executable": "%LOCALAPPDATA%\\Programs\\LWMediaPlayer\\LW-Library-Player.exe"
+          },
+          "date": "2026-12-19",
+          "notes": []
+        }
+      ]
+    }
+  ]
+}
