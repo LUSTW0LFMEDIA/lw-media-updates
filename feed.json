@@ -6,6 +6,25 @@
       "displayName": "LW Library Player",
       "releases": [
         {
+          "version": "2.1.4",
+          "channel": "stable",
+          "package": {
+            "url": "https://github.com/LUSTW0LFMEDIA/lw-media-updates/releases/download/v2.1.4/LW-MEDIA-Setup-2.1.4.msi",
+            "sha256": "bdf20b297a9b96dfbaa67bce1faed6a1cfe918e2198e39eaf4c1cc44b310210b",
+            "size": 159694848,
+            "type": "msi",
+            "executable": "%LOCALAPPDATA%\\Programs\\LWMediaPlayer\\LW-Library-Player.exe"
+          },
+          "date": "2026-12-22",
+          "notes": [
+            "Renombra fotos con un nombre corto a partir de su descripción, con vista previa y deshacer",
+            "Visor rápido de bajo consumo para abrir fotos desde Windows",
+            "Nuevas ventanas de álbumes y personas, y portada de álbum a elegir",
+            "Descripciones pro en la nube con RunPod (experimental)",
+            "Identidad visual común de las apps LW"
+          ]
+        },
+        {
           "version": "2.1.3",
           "channel": "stable",
           "package": {
