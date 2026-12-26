@@ -1,6 +1,6 @@
 {
-  "latest": "2.1.4",
-  "url": "https://github.com/LUSTW0LFMEDIA/lw-media-updates/releases/tag/v2.1.4",
-  "notes": "Renombra fotos con un nombre corto a partir de su descripción, visor rápido de bajo consumo para abrir fotos desde Windows, nuevas ventanas de álbumes y personas, descripciones pro en la nube (experimental) y la identidad visual común de las apps LW. Requiere Windows 10 o posterior.",
-  "notes_en": "Rename photos with a short name based on their description, a lightweight quick viewer for opening photos from Windows, new album and people windows, pro descriptions in the cloud (experimental) and the shared LW visual identity. Requires Windows 10 or later."
+  "latest": "2.2.0",
+  "url": "https://github.com/LUSTW0LFMEDIA/lw-media-updates/releases/tag/v2.2.0",
+  "notes": "Media Center renovado: inicio nuevo al estilo de Windows Media Center, bibliotecas de música, fotos y videos a pantalla completa, visor de fotos propio, menú con el botón Xbox y mejoras del salvapantallas. La app pasa a .NET 10 (incluido en el instalador) y buscar dentro de los videos es mucho más rápido. Requiere Windows 10 o posterior.",
+  "notes_en": "A renewed Media Center: a new start screen in the style of Windows Media Center, full-screen music, photo and video libraries, its own photo viewer, a menu on the Xbox button and screensaver improvements. The app moves to .NET 10 (bundled in the installer) and searching inside videos is much faster. Requires Windows 10 or later."
 }
