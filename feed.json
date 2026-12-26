@@ -6,6 +6,25 @@
       "displayName": "LW Library Player",
       "releases": [
         {
+          "version": "2.2.0",
+          "channel": "stable",
+          "package": {
+            "url": "https://github.com/LUSTW0LFMEDIA/lw-media-updates/releases/download/v2.2.0/LW-MEDIA-Setup-2.2.0.msi",
+            "sha256": "5f4a584d49e93535db8d4c449db2db08eb3ef4d69ce60e44f7039e895e21a1ba",
+            "size": 233566208,
+            "type": "msi",
+            "executable": "%LOCALAPPDATA%\\Programs\\LWMediaPlayer\\LW-Library-Player.exe"
+          },
+          "date": "2026-12-25",
+          "notes": [
+            "Media Center con inicio nuevo al estilo de Windows Media Center y menú con el botón Xbox",
+            "Biblioteca de música nueva, y fotos y videos a pantalla completa",
+            "Visor de fotos propio, explorador de carpetas y salvapantallas mejorado",
+            "La app pasa a .NET 10, incluido en el instalador",
+            "Buscar dentro de los videos es mucho más rápido"
+          ]
+        },
+        {
           "version": "2.1.4",
           "channel": "stable",
           "package": {
